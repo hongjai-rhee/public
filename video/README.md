@@ -9,7 +9,7 @@
 
 ⭐️ 트랜스포머 모델 어텐션 원리 [▶ Play Audio](https://drive.google.com/file/d/15lLqOj7GAbnZKlT1qOMSYhWapgO9qPo6/view?usp=drive_link).
 
-⭐️ 트랜스포머를 활용한 문서 복원 원리 [▶ Play Audio](https://drive.google.com/file/d/15lLqOj7GAbnZKlT1qOMSYhWapgO9qPo6/view?usp=drive_link).
+⭐️ 트랜스포머를 활용한 문서 복원 원리 [▶ Play Audio](https://drive.google.com/file/d/1dl3sod25pHoZ2OYWExf4SZc0TBCxdJGP/view?usp=sharing).
 
 ⭐️ PPO 강화학습 원리 [▶ Play Audio](https://drive.google.com/file/d/111lbc3ohuUlOUb0VlVEIMAZxqvR2Desk/view?usp=sharing)
 
