@@ -48,7 +48,7 @@ AI는 궁금하지만 어려운 용어와 코드는 부담스러운 분들을 �
 > 
 📢 공지사항은 [공지사항 페이지](./docs/)에서 확인하실 수 있습니다.
 > 
-📢 [##최신 업데이트 동영상##: 트랜스포머 응용](https://drive.google.com/file/d/1dl3sod25pHoZ2OYWExf4SZc0TBCxdJGP/view?usp=sharing)
+📢 **[최신 업데이트 동영상: 트랜스포머 응용](https://drive.google.com/file/d/1dl3sod25pHoZ2OYWExf4SZc0TBCxdJGP/view?usp=sharing)**
 
 ---
 
