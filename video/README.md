@@ -9,6 +9,8 @@
 
 ⭐️ 트랜스포머 모델 어텐션 원리 [▶ Play Audio](https://drive.google.com/file/d/15lLqOj7GAbnZKlT1qOMSYhWapgO9qPo6/view?usp=drive_link).
 
+⭐️ 트랜스포머를 활용한 문서 복원 원리 [▶ Play Audio](https://drive.google.com/file/d/15lLqOj7GAbnZKlT1qOMSYhWapgO9qPo6/view?usp=drive_link).
+
 ⭐️ PPO 강화학습 원리 [▶ Play Audio](https://drive.google.com/file/d/111lbc3ohuUlOUb0VlVEIMAZxqvR2Desk/view?usp=sharing)
 
 ⭐️ DDQN으로 학습한 달착륙선 테스트 비행 [▶ Play Audio](https://drive.google.com/file/d/1slsVLmzlPACsWR6GhPwtzk8r3J3SGBfP/view?usp=sharing).
